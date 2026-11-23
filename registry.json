@@ -8068,7 +8068,7 @@
     {
       "id": "pelorus",
       "name": "Pelorus",
-      "description": "[Pelorus](https://github.com/linuxserver/pelorus) is an AI navigator for Selkies-powered Linux desktops. Pelorus runs a FastAPI server that gives an LLM agent (Ollama, OpenAI-compatible, or Gemini) control over mouse, keyboard, screenshot, and window management via the [Pixelflux computer-use backend](https://github.com/linuxserver/pixelflux#computer-use-interface-wayland), a Linux accessibility tree (AT-SPI), and optional KWin D-Bus integration.",
+      "description": "Pelorus is the AI agent interface built into [Selkies](https://github.com/selkies-project/selkies). It describes the desktop to an LLM as text, the windows the Selkies window manager places and the controls applications expose over the Linux accessibility tree (AT-SPI), and drives it with mouse, keyboard, window and screenshot actions from a chat. This image runs Pelorus on the Selkies desktop with a split pane web interface.",
       "version": "1.0.0",
       "author": "https://github.com/technorabilia/portainer-templates/",
       "compose_url": "https://raw.githubusercontent.com/jojirokuNet/portainer-templates/main/compose/pelorus/docker-compose.yml",

@@ -4,6 +4,7 @@ services:
     restart: unless-stopped
     platform: "linux"
     ports:
+      - "3000:3000/tcp"
       - "3001:3001/tcp"
     volumes:
       - "/srv/lsio/pelorus/config:/config"
