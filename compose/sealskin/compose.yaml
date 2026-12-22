@@ -15,4 +15,5 @@ services:
       - PUID=${PUID:-1000}
       - PGID=${PGID:-1000}
       - TZ=${TZ:-Etc/UTC}
+      - SEALSKIN_SESSION_ISOLATION=${SEALSKIN_SESSION_ISOLATION:-false}
       - HOST_URL=${HOST_URL:-IP or subdomain.domain.com}
